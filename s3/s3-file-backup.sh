@@ -1,0 +1,3 @@
+FROM_BUCKET=
+TO_BUCKET=
+aws s3 sync s3://$FROM_BUCKET s3://$TO_BUCKET
